@@ -1,5 +1,5 @@
 # Simulation files
-sim/
+sim
 *.vcd
 *.vvp
 *.out
